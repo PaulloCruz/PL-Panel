@@ -1,0 +1,29 @@
+{
+  "Dormindo Fofo": {
+    "name": "Lofi",
+    "type": 2,
+    "details": "Zzz",
+    "state": "mimindo fofo",
+    "timestamps": {
+      "start": 1754281672276
+    }
+  },
+  "Pinando e Perdendo Valorant Jogando": {
+    "name": "Valorant",
+    "type": 0,
+    "details": "Viciado",
+    "state": "pinando e perdendo",
+    "timestamps": {
+      "start": 1754357780636
+    }
+  },
+  "CODb06 virando a noite": {
+    "name": "Call Of Duty",
+    "type": 0,
+    "details": "Viciado",
+    "state": "virando a noite",
+    "timestamps": {
+      "start": 1754358835487
+    }
+  }
+}
